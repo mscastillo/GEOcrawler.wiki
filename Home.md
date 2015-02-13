@@ -1,9 +1,7 @@
 **GEOcrawler: a web-crawler to retrieve information from GEO**
-================================================
+=============================================================
 
-# **geocrawler**
-
-`geocrawler` is a bash script that downloads information from all the samples within a given series from GEO and process them to summarize it in a table.
+`geocrawler` is a bash program that downloads information from all the samples within a given series from GEO and process them to summarize it in a table.
 
 ## Metadata download
 
