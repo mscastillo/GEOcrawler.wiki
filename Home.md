@@ -27,6 +27,4 @@ by using a set of keywords and performing text matching along the samples descri
 
 ### Output
 
-The output table summarises the main features of all the samples from a given series. Alternatively, the output format may be retrieved to match the structure of the *staging.staging_table* table from CODEX's DB by using the `--staging` option.
-
-The output table is stored with a default name that could be modify by using the `--output` option followed by destination file name. The format of the output table will be in *tsv*, independently of the custom file name and extension.
+The output table summarises the main features of all the samples from a given series. The output file is stored with a default name that could be modify by using the `--output` option followed by destination file name. The format of the output table will be in *tsv*, independently of the custom file name and extension.
